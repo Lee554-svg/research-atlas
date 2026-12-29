@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c1018">
+  <meta name="description" content="중세와 근대의 군사학, 마도학, 경제학, 기술학 연구 경로와 효과, 특수 해금 조건을 살펴보는 연구 지도">
+  <title>연구트리 아카이브 · ATLAS</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./data.js" defer></script>
+  <script src="./layout.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="seal" viewBox="0 0 32 32">
+        <path d="M16 1C17.4 11.2 20.8 14.6 31 16 20.8 17.4 17.4 20.8 16 31 14.6 20.8 11.2 17.4 1 16 11.2 14.6 14.6 11.2 16 1Z"/>
+      </symbol>
+      <symbol id="military" viewBox="0 0 32 32">
+        <path d="m20.2 18.2 7.4-8.4.7-6-5.8.9-8.3 9.5M11.3 17.3 7.6 21.5l2.8 2.6 3.8-4.2M4.9 18.9l8.2 7.6M9 22.8l-4.9 5.4M2.9 26.9l2.6 2.3"/>
+        <path d="m21.6 24.1 2.8-2.6L9.5 4.7l-5.8-.9.7 6zM27.1 18.9l-8.2 7.6M23 22.8l4.9 5.4M29.1 26.9l-2.6 2.3"/>
+      </symbol>
+      <symbol id="arcane" viewBox="0 0 32 32">
+        <use href="#seal" width="32" height="32"/><path d="m16 12 2.6 4-2.6 4-2.6-4Z" fill="currentColor" stroke="none"/>
+      </symbol>
+      <symbol id="economy" viewBox="0 0 32 32">
+        <path d="M6 4h4v4h4V4h4v4h4V4h4v8l-4 3v3c0 3 1 5 3 7H7c2-2 3-4 3-7v-3l-4-3zM9.5 15h13M5 28.5h22M9 22h14"/>
+      </symbol>
+      <symbol id="technology" viewBox="0 0 32 32">
+        <path d="M13.5 2.4h5l.9 3.8 2.4 1 3.3-2 3.5 3.6-2 3.3 1 2.4 3.4.8v4.9l-3.4.9-1 2.4 2 3.3-3.5 3.5-3.3-2-2.4 1-.9 3.5h-5l-.9-3.5-2.4-1-3.3 2-3.5-3.5 2-3.3-1-2.4-3.4-.9v-4.9l3.4-.8 1-2.4-2-3.3 3.5-3.6 3.3 2 2.4-1Z" transform="translate(1.6 .15) scale(.9)"/>
+        <circle cx="16" cy="16" r="5"/>
+      </symbol>
+      <symbol id="eye" viewBox="0 0 24 24"><path d="M2 12s3.2-7 10-7 10 7 10 7-3.2 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></symbol>
+      <symbol id="center" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/><circle cx="12" cy="12" r="1.7"/></symbol>
+      <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/></symbol>
+      <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    </defs>
+  </svg>
+  <header>
+    <a class="brand" href="#" aria-label="연구트리 아카이브 중심으로">
+      <svg class="icon" aria-hidden="true"><use href="#seal"/></svg>
+      <span>연구트리 아카이브<small>THE ARCHIVE OF KNOWLEDGE</small></span>
+    </a>
+    <nav class="eras" role="tablist" aria-label="시대">
+      <button id="medieval" role="tab" aria-controls="map" data-era="중세" aria-selected="true">중세</button>
+      <button id="modern" role="tab" aria-controls="map" data-era="근대" aria-selected="false" tabindex="-1">근대</button>
+    </nav>
+    <div class="header-end">
+      <button id="show-effects" aria-pressed="true" aria-label="효과 표시" title="연구 효과 표시 전환">
+        <svg class="icon" aria-hidden="true"><use href="#eye"/></svg><span>효과 표시</span><i></i>
+      </button>
+      <button id="help" class="icon-button" aria-label="도움말">?</button>
+    </div>
+  </header>
+  <main id="map" role="tabpanel" aria-labelledby="medieval">
+    <svg id="canvas" tabindex="0" aria-label="연구 지도. 방향키로 이동, 더하기와 빼기로 확대축소, Home으로 중심 이동">
+      <defs>
+        <radialGradient id="hubFill"><stop stop-color="#202735"/><stop offset="1" stop-color="#111721"/></radialGradient>
+      </defs>
+      <g id="world">
+        <g id="decor" aria-hidden="true">
+          <circle r="239"/><circle r="475"/><circle r="790"/>
+          <path d="M-56 0H-12 M12 0H56 M0 -54V-12 M0 12V54 M0 -5L4 0L0 5L-4 0Z"/>
+        </g>
+        <g id="edges"></g><g id="condition-edges"></g><g id="nodes"></g>
+      </g>
+    </svg>
+    <div class="map-top"><span class="live-dot"></span>RESEARCH ATLAS <span class="divider">/</span><span id="count"></span></div>
+    <div class="map-bottom"><svg class="icon" aria-hidden="true"><use href="#seal"/></svg><span id="position-label">네 학문의 중심</span><span class="hint">드래그로 이동 · 휠로 확대</span></div>
+    <div class="controls" role="group" aria-label="지도 조작">
+      <button id="home" title="네 학문의 중심으로" aria-label="네 학문의 중심으로"><svg class="icon" aria-hidden="true"><use href="#center"/></svg></button>
+      <button id="fit" title="전체 지도 보기" aria-label="전체 지도 보기"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
+      <i></i>
+      <button id="minus" aria-label="축소">−</button><output id="zoom" aria-live="off">100%</output><button id="plus" aria-label="확대">+</button>
+    </div>
+  </main>
+  <section class="navigator" aria-label="연구 분야 탐색">
+    <div class="intro">
+      <div class="eyebrow">EXPLORE THE ARCHIVE</div>
+      <h1>지식에서 시작되는<br><em>새로운 가능성.</em></h1>
+      <p>네 개의 학문, 하나로 이어지는 세계.<br>가지를 따라 연구의 흐름을 탐험하세요.</p>
+    </div>
+    <div class="search">
+      <svg class="icon" aria-hidden="true"><use href="#magnify"/></svg>
+      <input type="search" id="search" placeholder="연구 이름 검색" autocomplete="off" aria-label="연구 이름 검색" aria-controls="results">
+      <kbd>/</kbd>
+      <div id="results" hidden></div>
+    </div>
+    <nav id="fields" aria-label="학문 바로가기"></nav>
+    <label class="toggle" title="특수 조건 연결선 표시"><input type="checkbox" aria-label="특수 조건 연결선" id="show-links"><span>특수 조건 연결선</span><i></i></label>
+  </section>
+  <aside id="detail" hidden aria-label="연구 상세 정보">
+    <div class="panel-tools">
+      <button id="back-detail" hidden>이전 연구</button>
+      <button id="close-detail" class="icon-button" aria-label="상세 정보 닫기"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    </div>
+    <div id="detail-content"></div>
+  </aside>
+  <dialog id="help-dialog" aria-labelledby="guide">
+    <button id="close-help" class="icon-button" aria-label="도움말 닫기"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    <div class="eyebrow">ARCHIVIST’S GUIDE</div>
+    <h2 id="guide">연구 지도를 읽는 방법</h2>
+    <p>시대를 선택한 뒤 학문 이름을 누르면 해당 학문의 중심으로 이동합니다. 검색으로 두 시대의 연구를 모두 찾을 수 있습니다.</p>
+    <p>한 손가락이나 마우스로 지도를 끌어 이동하세요. 두 손가락을 벌리거나 모으고, 마우스에서는 휠을 돌려 확대하거나 축소할 수 있습니다.</p>
+    <p>원의 아래에는 핵심 효과가 보입니다. 80% 미만으로 축소하면 효과가 자동으로 숨겨집니다. 원을 눌러 전체 효과와 조건을 확인하세요.</p>
+    <div class="legend"><span>연구 경로</span><span>특수 해금 조건</span></div>
+    <p>중심에서 바깥쪽으로 연구가 이어집니다. 점선은 같은 시대의 조건을 연결합니다. 다른 시대나 학문의 연구는 조건에서 이름을 눌러 이동하세요.</p>
+    <p>방향키로 이동 · + / − 확대축소 · Home 중심 · / 검색 · Esc 닫기</p>
+    <a href="./research-data.json" download>연구 데이터 내려받기 (JSON)</a>
+  </dialog>
+  <div id="status" class="sr-only" aria-live="polite"></div>
+</body>
+</html>

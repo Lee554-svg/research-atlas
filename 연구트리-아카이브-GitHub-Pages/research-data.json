@@ -1,0 +1,4264 @@
+{
+  "version": 3,
+  "fields": [
+    {
+      "id": "military",
+      "name": "군사학",
+      "color": "#d78b80",
+      "icon": "⚔"
+    },
+    {
+      "id": "arcane",
+      "name": "마도학",
+      "color": "#b59bdd",
+      "icon": "✧"
+    },
+    {
+      "id": "economy",
+      "name": "경제학",
+      "color": "#d6b875",
+      "icon": "♜"
+    },
+    {
+      "id": "technology",
+      "name": "기술학",
+      "color": "#83b9cf",
+      "icon": "⚙"
+    }
+  ],
+  "groups": [
+    {
+      "id": "military-0",
+      "field": "military",
+      "era": "중세",
+      "name": "보병",
+      "roots": [
+        "r001"
+      ]
+    },
+    {
+      "id": "military-1",
+      "field": "military",
+      "era": "중세",
+      "name": "궁병",
+      "roots": [
+        "r006"
+      ]
+    },
+    {
+      "id": "military-2",
+      "field": "military",
+      "era": "중세",
+      "name": "기병",
+      "roots": [
+        "r011"
+      ]
+    },
+    {
+      "id": "military-3",
+      "field": "military",
+      "era": "중세",
+      "name": "연구",
+      "roots": [
+        "r018",
+        "r021",
+        "r024"
+      ]
+    },
+    {
+      "id": "military-4",
+      "field": "military",
+      "era": "중세",
+      "name": "공성",
+      "roots": [
+        "r027"
+      ]
+    },
+    {
+      "id": "military-5",
+      "field": "military",
+      "era": "근대",
+      "name": "보병",
+      "roots": [
+        "r031"
+      ]
+    },
+    {
+      "id": "military-6",
+      "field": "military",
+      "era": "근대",
+      "name": "기병",
+      "roots": [
+        "r042",
+        "r044",
+        "r047"
+      ]
+    },
+    {
+      "id": "military-7",
+      "field": "military",
+      "era": "근대",
+      "name": "연구",
+      "roots": [
+        "r051",
+        "r052",
+        "r054"
+      ]
+    },
+    {
+      "id": "military-8",
+      "field": "military",
+      "era": "근대",
+      "name": "공성",
+      "roots": [
+        "r057"
+      ]
+    },
+    {
+      "id": "arcane-26",
+      "field": "arcane",
+      "era": "중세",
+      "name": "공통 시작점",
+      "roots": [
+        "r061"
+      ]
+    },
+    {
+      "id": "arcane-9",
+      "field": "arcane",
+      "era": "중세",
+      "name": "전쟁",
+      "roots": [
+        "r062"
+      ]
+    },
+    {
+      "id": "arcane-10",
+      "field": "arcane",
+      "era": "중세",
+      "name": "연구",
+      "roots": [
+        "r072"
+      ]
+    },
+    {
+      "id": "arcane-13",
+      "field": "arcane",
+      "era": "근대",
+      "name": "연구",
+      "roots": [
+        "r082",
+        "r086",
+        "r088"
+      ]
+    },
+    {
+      "id": "arcane-14",
+      "field": "arcane",
+      "era": "근대",
+      "name": "공성",
+      "roots": [
+        "r092"
+      ]
+    },
+    {
+      "id": "economy-15",
+      "field": "economy",
+      "era": "중세",
+      "name": "국가",
+      "roots": [
+        "r100",
+        "r103",
+        "r106"
+      ]
+    },
+    {
+      "id": "economy-16",
+      "field": "economy",
+      "era": "중세",
+      "name": "시민",
+      "roots": [
+        "r109"
+      ]
+    },
+    {
+      "id": "economy-17",
+      "field": "economy",
+      "era": "근대",
+      "name": "국가",
+      "roots": [
+        "r122",
+        "r125",
+        "r128"
+      ]
+    },
+    {
+      "id": "economy-18",
+      "field": "economy",
+      "era": "근대",
+      "name": "시민",
+      "roots": [
+        "r130",
+        "r133"
+      ]
+    },
+    {
+      "id": "technology-19",
+      "field": "technology",
+      "era": "중세",
+      "name": "행정",
+      "roots": [
+        "r136",
+        "r141"
+      ]
+    },
+    {
+      "id": "technology-20",
+      "field": "technology",
+      "era": "중세",
+      "name": "경제",
+      "roots": [
+        "r148",
+        "r152"
+      ]
+    },
+    {
+      "id": "technology-21",
+      "field": "technology",
+      "era": "중세",
+      "name": "연구",
+      "roots": [
+        "r155",
+        "r159"
+      ]
+    },
+    {
+      "id": "technology-22",
+      "field": "technology",
+      "era": "중세",
+      "name": "선박",
+      "roots": [
+        "r166"
+      ]
+    },
+    {
+      "id": "technology-23",
+      "field": "technology",
+      "era": "근대",
+      "name": "행정",
+      "roots": [
+        "r170",
+        "r173",
+        "r177",
+        "r180",
+        "r184"
+      ]
+    },
+    {
+      "id": "technology-24",
+      "field": "technology",
+      "era": "근대",
+      "name": "연구",
+      "roots": [
+        "r188",
+        "r192",
+        "r195"
+      ]
+    },
+    {
+      "id": "technology-25",
+      "field": "technology",
+      "era": "근대",
+      "name": "선박",
+      "roots": [
+        "r217"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "r001",
+      "name": "화살 방어",
+      "field": "military",
+      "era": "중세",
+      "category": "보병",
+      "group": "military-0",
+      "tier": 1,
+      "effects": [
+        "방패"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r002",
+      "name": "더 좋은 무장",
+      "field": "military",
+      "era": "중세",
+      "category": "보병",
+      "group": "military-0",
+      "tier": 2,
+      "effects": [
+        "사슬갑옷"
+      ],
+      "prerequisites": [
+        "r001"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r003",
+      "name": "기병전 대응",
+      "field": "military",
+      "era": "중세",
+      "category": "보병",
+      "group": "military-0",
+      "tier": 3,
+      "effects": [
+        "파이크"
+      ],
+      "prerequisites": [
+        "r002"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r004",
+      "name": "보병의 무쓸모",
+      "field": "military",
+      "era": "중세",
+      "category": "보병",
+      "group": "military-0",
+      "tier": 4,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r003"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r005",
+      "name": "완벽성 추구 군대",
+      "field": "military",
+      "era": "중세",
+      "category": "보병",
+      "group": "military-0",
+      "tier": 5,
+      "effects": [
+        "풀플레이트 아머"
+      ],
+      "prerequisites": [
+        "r004"
+      ],
+      "conditions": [
+        "냉병기 장인 우대 연구 완료",
+        "국내 철강 생산량 3,000+",
+        "도합 병력 5,000+"
+      ]
+    },
+    {
+      "id": "r006",
+      "name": "원거리 공격",
+      "field": "military",
+      "era": "중세",
+      "category": "궁병",
+      "group": "military-1",
+      "tier": 1,
+      "effects": [
+        "활 해금"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r007",
+      "name": "더 먼 거리",
+      "field": "military",
+      "era": "중세",
+      "category": "궁병",
+      "group": "military-1",
+      "tier": 2,
+      "effects": [
+        "장궁"
+      ],
+      "prerequisites": [
+        "r006"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r008",
+      "name": "재료적 복합성",
+      "field": "military",
+      "era": "중세",
+      "category": "궁병",
+      "group": "military-1",
+      "tier": 3,
+      "effects": [
+        "복합궁"
+      ],
+      "prerequisites": [
+        "r007"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r009",
+      "name": "기사의 공포",
+      "field": "military",
+      "era": "중세",
+      "category": "궁병",
+      "group": "military-1",
+      "tier": 4,
+      "effects": [
+        "쇠뇌"
+      ],
+      "prerequisites": [
+        "r008"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r010",
+      "name": "꿰뚫기 위한 기술",
+      "field": "military",
+      "era": "중세",
+      "category": "궁병",
+      "group": "military-1",
+      "tier": 5,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r009"
+      ],
+      "conditions": [
+        "냉병기 장인 우대 연구 완료",
+        "국내 철강 생산량 4,000+",
+        "최대 병력 수 10,000+"
+      ]
+    },
+    {
+      "id": "r011",
+      "name": "방진 돌파술",
+      "field": "military",
+      "era": "중세",
+      "category": "기병",
+      "group": "military-2",
+      "tier": 1,
+      "effects": [
+        "경기병"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r012",
+      "name": "속도의 유용성",
+      "field": "military",
+      "era": "중세",
+      "category": "기병",
+      "group": "military-2",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r011"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r013",
+      "name": "파르티안 샷",
+      "field": "military",
+      "era": "중세",
+      "category": "기병",
+      "group": "military-2",
+      "tier": 3,
+      "effects": [
+        "궁기병"
+      ],
+      "prerequisites": [
+        "r012"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r014",
+      "name": "공포의 군대",
+      "field": "military",
+      "era": "중세",
+      "category": "기병",
+      "group": "military-2",
+      "tier": 4,
+      "effects": [
+        "유목기병"
+      ],
+      "prerequisites": [
+        "r013"
+      ],
+      "conditions": [
+        "재료적 복합성 연구 완료",
+        "국내 군마 생산량 4,000+"
+      ]
+    },
+    {
+      "id": "r015",
+      "name": "더 강한 무장",
+      "field": "military",
+      "era": "중세",
+      "category": "기병",
+      "group": "military-2",
+      "tier": 3,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r012"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r016",
+      "name": "적진 충격",
+      "field": "military",
+      "era": "중세",
+      "category": "기병",
+      "group": "military-2",
+      "tier": 4,
+      "effects": [
+        "창기병"
+      ],
+      "prerequisites": [
+        "r015"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r017",
+      "name": "전쟁의 지배자",
+      "field": "military",
+      "era": "중세",
+      "category": "기병",
+      "group": "military-2",
+      "tier": 5,
+      "effects": [
+        "중기병"
+      ],
+      "prerequisites": [
+        "r016"
+      ],
+      "conditions": [
+        "기병전 대응 연구 완료",
+        "국내 군마 생산량 2,000+",
+        "5,000금화 지불"
+      ]
+    },
+    {
+      "id": "r018",
+      "name": "기타 잡지식 연구",
+      "field": "military",
+      "era": "중세",
+      "category": "연구",
+      "group": "military-3",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r019",
+      "name": "마법국가 근간 탐구",
+      "field": "military",
+      "era": "중세",
+      "category": "연구",
+      "group": "military-3",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r018"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r020",
+      "name": "마법적 연구의 필요성",
+      "field": "military",
+      "era": "중세",
+      "category": "연구",
+      "group": "military-3",
+      "tier": 3,
+      "effects": [
+        "미공개"
+      ],
+      "prerequisites": [
+        "r019"
+      ],
+      "conditions": [
+        "국내 마석 생산량 20,000+",
+        "100,000금화 투자"
+      ]
+    },
+    {
+      "id": "r021",
+      "name": "냉병기 장인 우대",
+      "field": "military",
+      "era": "중세",
+      "category": "연구",
+      "group": "military-3",
+      "tier": 1,
+      "effects": [
+        "철 생산 +1,000"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r022",
+      "name": "철광석 가공 확대",
+      "field": "military",
+      "era": "중세",
+      "category": "연구",
+      "group": "military-3",
+      "tier": 2,
+      "effects": [
+        "철 생산 +2,000"
+      ],
+      "prerequisites": [
+        "r021"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r023",
+      "name": "철괴 생산 우수성",
+      "field": "military",
+      "era": "중세",
+      "category": "연구",
+      "group": "military-3",
+      "tier": 3,
+      "effects": [
+        "철 생산 +5,000"
+      ],
+      "prerequisites": [
+        "r022"
+      ],
+      "conditions": [
+        "철제 농기구 보급 연구 완료",
+        "국내 철강 생산량 5,000+"
+      ]
+    },
+    {
+      "id": "r024",
+      "name": "보급병 필요성 절감",
+      "field": "military",
+      "era": "중세",
+      "category": "연구",
+      "group": "military-3",
+      "tier": 1,
+      "effects": [
+        "군대 곡식 소모량 -10%"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r025",
+      "name": "군장 무게 증가",
+      "field": "military",
+      "era": "중세",
+      "category": "연구",
+      "group": "military-3",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r024"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r026",
+      "name": "최후의 한입까지",
+      "field": "military",
+      "era": "중세",
+      "category": "연구",
+      "group": "military-3",
+      "tier": 3,
+      "effects": [
+        "곡식이 없어도 한 턴은 패널티를 받지 않음"
+      ],
+      "prerequisites": [
+        "r025"
+      ],
+      "conditions": [
+        "황무지 개간 장려 연구 완료",
+        "국내 곡식 생산량 5,000+",
+        "최대 병력 수 10,000+"
+      ]
+    },
+    {
+      "id": "r027",
+      "name": "성문 돌파",
+      "field": "military",
+      "era": "중세",
+      "category": "공성",
+      "group": "military-4",
+      "tier": 1,
+      "effects": [
+        "공성추"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r028",
+      "name": "투석의 위험성",
+      "field": "military",
+      "era": "중세",
+      "category": "공성",
+      "group": "military-4",
+      "tier": 2,
+      "effects": [
+        "투석기"
+      ],
+      "prerequisites": [
+        "r027"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r029",
+      "name": "더 빠르고 더 강력한",
+      "field": "military",
+      "era": "중세",
+      "category": "공성",
+      "group": "military-4",
+      "tier": 3,
+      "effects": [
+        "트레뷰셋"
+      ],
+      "prerequisites": [
+        "r028"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r030",
+      "name": "기술적인 과도기",
+      "field": "military",
+      "era": "중세",
+      "category": "공성",
+      "group": "military-4",
+      "tier": 4,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r029"
+      ],
+      "conditions": [
+        "주요자원에 대한 전매 연구 완료",
+        "국내 철강 생산량 4,000+"
+      ]
+    },
+    {
+      "id": "r061",
+      "name": "마력과의 교감",
+      "field": "arcane",
+      "era": "중세",
+      "category": "공통 시작점",
+      "group": "arcane-26",
+      "tier": 1,
+      "effects": [
+        "모든 중세 마도학 연구의 시작점"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r062",
+      "name": "마법적인 재능 개화",
+      "field": "arcane",
+      "era": "중세",
+      "category": "전쟁",
+      "group": "arcane-9",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r061"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r231",
+      "name": "이능 탐구 심화",
+      "field": "arcane",
+      "era": "중세",
+      "category": "전쟁",
+      "group": "arcane-9",
+      "tier": 3,
+      "effects": [
+        "미기재"
+      ],
+      "prerequisites": [
+        "r062"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r232",
+      "name": "용의 후예",
+      "field": "arcane",
+      "era": "중세",
+      "category": "전쟁",
+      "group": "arcane-9",
+      "tier": 4,
+      "effects": [
+        "마법사 해금"
+      ],
+      "prerequisites": [
+        "r231"
+      ],
+      "conditions": [
+        "마법적 연구의 필요성 연구 완료"
+      ]
+    },
+    {
+      "id": "r072",
+      "name": "미지를 향한 탐구심",
+      "field": "arcane",
+      "era": "중세",
+      "category": "연구",
+      "group": "arcane-10",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r061"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r073",
+      "name": "금을 만들고픈 마음",
+      "field": "arcane",
+      "era": "중세",
+      "category": "연구",
+      "group": "arcane-10",
+      "tier": 3,
+      "effects": [
+        "연금술 개발"
+      ],
+      "prerequisites": [
+        "r072"
+      ],
+      "conditions": [
+        "연구자 계열 마법사 장교 보유 1+",
+        "희귀자원 생산량 통합 1,000+",
+        "100,000금화 지불"
+      ]
+    },
+    {
+      "id": "r074",
+      "name": "허구적 신화",
+      "field": "arcane",
+      "era": "중세",
+      "category": "연구",
+      "group": "arcane-10",
+      "tier": 4,
+      "effects": [
+        "미공개"
+      ],
+      "prerequisites": [
+        "r073"
+      ],
+      "conditions": [
+        "연구자 계열 마법사 장교 보유 3+",
+        "희귀자원 생산량 통합 3,000+",
+        "300,000금화 지불"
+      ]
+    },
+    {
+      "id": "r075",
+      "name": "더욱 순도 깊은 생각",
+      "field": "arcane",
+      "era": "중세",
+      "category": "연구",
+      "group": "arcane-10",
+      "tier": 3,
+      "effects": [
+        "고대마법 연구 가능"
+      ],
+      "prerequisites": [
+        "r072"
+      ],
+      "conditions": [
+        "아무 고대마법 혹은 고대종과 접촉"
+      ]
+    },
+    {
+      "id": "r076",
+      "name": "진실된 근원",
+      "field": "arcane",
+      "era": "중세",
+      "category": "연구",
+      "group": "arcane-10",
+      "tier": 4,
+      "effects": [
+        "미공개"
+      ],
+      "prerequisites": [
+        "r075"
+      ],
+      "conditions": [
+        "고대마법 및 고대종 소유 3+",
+        "국내 마석 계열 자원 생산량 50,000+",
+        "전설급 마법사 장교 보유 1+"
+      ]
+    },
+    {
+      "id": "r100",
+      "name": "국가 정책적 이점",
+      "field": "economy",
+      "era": "중세",
+      "category": "국가",
+      "group": "economy-15",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r101",
+      "name": "주요자원에 대한 전매",
+      "field": "economy",
+      "era": "중세",
+      "category": "국가",
+      "group": "economy-15",
+      "tier": 2,
+      "effects": [
+        "세금 +400"
+      ],
+      "prerequisites": [
+        "r100"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r102",
+      "name": "필요성 있는 자원 탐사",
+      "field": "economy",
+      "era": "중세",
+      "category": "국가",
+      "group": "economy-15",
+      "tier": 3,
+      "effects": [
+        "희귀자원을 발견할 확률 발생"
+      ],
+      "prerequisites": [
+        "r101"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r103",
+      "name": "황무지 개간 장려",
+      "field": "economy",
+      "era": "중세",
+      "category": "국가",
+      "group": "economy-15",
+      "tier": 1,
+      "effects": [
+        "불안정 감소"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r104",
+      "name": "외부이민 환대",
+      "field": "economy",
+      "era": "중세",
+      "category": "국가",
+      "group": "economy-15",
+      "tier": 2,
+      "effects": [
+        "불안정 추가 감소"
+      ],
+      "prerequisites": [
+        "r103"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r105",
+      "name": "기초적인 치안유지",
+      "field": "economy",
+      "era": "중세",
+      "category": "국가",
+      "group": "economy-15",
+      "tier": 3,
+      "effects": [
+        "불안정 발생 방지"
+      ],
+      "prerequisites": [
+        "r104"
+      ],
+      "conditions": [
+        "도합 병력 수 5,000+"
+      ]
+    },
+    {
+      "id": "r106",
+      "name": "항구 재정비",
+      "field": "economy",
+      "era": "중세",
+      "category": "국가",
+      "group": "economy-15",
+      "tier": 1,
+      "effects": [
+        "직접 효과 없음",
+        "무역에 필요"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r107",
+      "name": "주화의 순도 사수",
+      "field": "economy",
+      "era": "중세",
+      "category": "국가",
+      "group": "economy-15",
+      "tier": 2,
+      "effects": [
+        "상업화폐 보유 시 세금 +1,000"
+      ],
+      "prerequisites": [
+        "r106"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r108",
+      "name": "도량형 통일정책",
+      "field": "economy",
+      "era": "중세",
+      "category": "국가",
+      "group": "economy-15",
+      "tier": 3,
+      "effects": [
+        "자원 생산량 증가"
+      ],
+      "prerequisites": [
+        "r107"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r109",
+      "name": "국가 경제의 근본",
+      "field": "economy",
+      "era": "중세",
+      "category": "시민",
+      "group": "economy-16",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r110",
+      "name": "농민들의 문제점 파악",
+      "field": "economy",
+      "era": "중세",
+      "category": "시민 · 농민",
+      "group": "economy-16",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r109"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r111",
+      "name": "윤작을 통한 생산",
+      "field": "economy",
+      "era": "중세",
+      "category": "시민 · 농민",
+      "group": "economy-16",
+      "tier": 3,
+      "effects": [
+        "곡식 생산 +1,000"
+      ],
+      "prerequisites": [
+        "r110"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r112",
+      "name": "황금으로 물든 농지",
+      "field": "economy",
+      "era": "중세",
+      "category": "시민 · 농민",
+      "group": "economy-16",
+      "tier": 4,
+      "effects": [
+        "곡식 생산 +5,000"
+      ],
+      "prerequisites": [
+        "r111"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r113",
+      "name": "장인들의 집합을 유도",
+      "field": "economy",
+      "era": "중세",
+      "category": "시민 · 장인",
+      "group": "economy-16",
+      "tier": 2,
+      "effects": [
+        "장인 집결 및 장인 정치력 증가"
+      ],
+      "prerequisites": [
+        "r109"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r114",
+      "name": "품질 우수성 유지",
+      "field": "economy",
+      "era": "중세",
+      "category": "시민 · 장인",
+      "group": "economy-16",
+      "tier": 3,
+      "effects": [
+        "무역품 수익 +100"
+      ],
+      "prerequisites": [
+        "r113"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r115",
+      "name": "황금으로 빚은 공예",
+      "field": "economy",
+      "era": "중세",
+      "category": "시민 · 장인",
+      "group": "economy-16",
+      "tier": 4,
+      "effects": [
+        "무역품 슬롯 +1"
+      ],
+      "prerequisites": [
+        "r114"
+      ],
+      "conditions": [
+        "거래 중인 무역품목에 공예품 존재"
+      ]
+    },
+    {
+      "id": "r116",
+      "name": "상인들의 어려움 지원",
+      "field": "economy",
+      "era": "중세",
+      "category": "시민 · 상인",
+      "group": "economy-16",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r109"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r117",
+      "name": "상인 조합의 형성",
+      "field": "economy",
+      "era": "중세",
+      "category": "시민 · 상인",
+      "group": "economy-16",
+      "tier": 3,
+      "effects": [
+        "상인길드 등장",
+        "대출 가능"
+      ],
+      "prerequisites": [
+        "r116"
+      ],
+      "conditions": [
+        "무역 품목 2+",
+        "세금 이외의 수익 1,000금화+"
+      ]
+    },
+    {
+      "id": "r118",
+      "name": "황금으로 채운 창고",
+      "field": "economy",
+      "era": "중세",
+      "category": "시민 · 상인",
+      "group": "economy-16",
+      "tier": 4,
+      "effects": [
+        "무역품 수익 +500"
+      ],
+      "prerequisites": [
+        "r117"
+      ],
+      "conditions": [
+        "세금 이외의 수익 3,000금화+",
+        "해상 지배권 10% 이상 보유",
+        "5,000금화 지불"
+      ]
+    },
+    {
+      "id": "r119",
+      "name": "마법적인 해결책 제시",
+      "field": "economy",
+      "era": "중세",
+      "category": "시민 · 마법",
+      "group": "economy-16",
+      "tier": 2,
+      "effects": [
+        "미기재"
+      ],
+      "prerequisites": [
+        "r109"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r120",
+      "name": "액화 천둥의 위엄",
+      "field": "economy",
+      "era": "중세",
+      "category": "시민 · 마법",
+      "group": "economy-16",
+      "tier": 3,
+      "effects": [
+        "미기재"
+      ],
+      "prerequisites": [
+        "r119"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r121",
+      "name": "황금으로 빛난 영광",
+      "field": "economy",
+      "era": "중세",
+      "category": "시민 · 마법",
+      "group": "economy-16",
+      "tier": 4,
+      "effects": [
+        "미기재"
+      ],
+      "prerequisites": [
+        "r120"
+      ],
+      "conditions": [
+        "국내 마석 생산량 6,000+",
+        "영웅급 마법사 장교 보유 3+"
+      ]
+    },
+    {
+      "id": "r136",
+      "name": "계약의 진실성",
+      "field": "technology",
+      "era": "중세",
+      "category": "행정",
+      "group": "technology-19",
+      "tier": 1,
+      "effects": [
+        "종속국 세금을 ‘상’으로 설정 가능"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r137",
+      "name": "관습법 정리 시도",
+      "field": "technology",
+      "era": "중세",
+      "category": "행정",
+      "group": "technology-19",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r136"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r138",
+      "name": "성문헌장 제정",
+      "field": "technology",
+      "era": "중세",
+      "category": "행정",
+      "group": "technology-19",
+      "tier": 3,
+      "effects": [
+        "법 제정 해금"
+      ],
+      "prerequisites": [
+        "r137"
+      ],
+      "conditions": [
+        "국가 정통성 90+",
+        "정부에서 통과되어야 함"
+      ]
+    },
+    {
+      "id": "r139",
+      "name": "기초적인 헌법",
+      "field": "technology",
+      "era": "중세",
+      "category": "행정",
+      "group": "technology-19",
+      "tier": 4,
+      "effects": [
+        "왕권 강화 및 헌법 제정"
+      ],
+      "prerequisites": [
+        "r138"
+      ],
+      "conditions": [
+        "정부에서 통과되어야 함",
+        "민중의 의지 혹은 맹목적인 충성 연구 완료"
+      ]
+    },
+    {
+      "id": "r140",
+      "name": "조세제도 정비",
+      "field": "technology",
+      "era": "중세",
+      "category": "행정",
+      "group": "technology-19",
+      "tier": 4,
+      "effects": [
+        "세금 +n"
+      ],
+      "prerequisites": [
+        "r138"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r141",
+      "name": "국가체제 재정비",
+      "field": "technology",
+      "era": "중세",
+      "category": "행정",
+      "group": "technology-19",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r142",
+      "name": "주요인사 지지 확보",
+      "field": "technology",
+      "era": "중세",
+      "category": "행정",
+      "group": "technology-19",
+      "tier": 2,
+      "effects": [
+        "중상주의 기초 연구"
+      ],
+      "prerequisites": [
+        "r141"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r143",
+      "name": "민중의 의지",
+      "field": "technology",
+      "era": "중세",
+      "category": "행정",
+      "group": "technology-19",
+      "tier": 3,
+      "effects": [
+        "일부 법안의 선행 연구"
+      ],
+      "prerequisites": [
+        "r142"
+      ],
+      "conditions": [
+        "귀족, 성직자를 제외한 계층 영향력 30% 이상",
+        "귀족, 성직자를 제외한 계층 정통성 20 이상"
+      ]
+    },
+    {
+      "id": "r144",
+      "name": "중상주의 채택",
+      "field": "technology",
+      "era": "중세",
+      "category": "행정",
+      "group": "technology-19",
+      "tier": 4,
+      "effects": [
+        "중상주의 제정 가능"
+      ],
+      "prerequisites": [
+        "r143"
+      ],
+      "conditions": [
+        "자체 세금 10,000+",
+        "전체 세입 20,000+"
+      ]
+    },
+    {
+      "id": "r146",
+      "name": "맹목적인 충성",
+      "field": "technology",
+      "era": "중세",
+      "category": "행정",
+      "group": "technology-19",
+      "tier": 3,
+      "effects": [
+        "영지귀족 소멸"
+      ],
+      "prerequisites": [
+        "r142"
+      ],
+      "conditions": [
+        "성문헌장 제정 연구 완료",
+        "도합 병력 수 10,000+",
+        "국가 정통성 100+"
+      ]
+    },
+    {
+      "id": "r147",
+      "name": "왕권의 절대성",
+      "field": "technology",
+      "era": "중세",
+      "category": "행정",
+      "group": "technology-19",
+      "tier": 4,
+      "effects": [
+        "계몽전제정 체제"
+      ],
+      "prerequisites": [
+        "r146"
+      ],
+      "conditions": [
+        "국가위신 강대국 이상",
+        "도합 병력 수 40,000+"
+      ]
+    },
+    {
+      "id": "r145",
+      "name": "이상향의 확립",
+      "field": "technology",
+      "era": "중세",
+      "category": "행정",
+      "group": "technology-19",
+      "tier": 5,
+      "effects": [
+        "계몽주의 진입"
+      ],
+      "prerequisites": [
+        "r144",
+        "r147"
+      ],
+      "conditions": [
+        "어떤 종류의 대학이든 존재",
+        "전체 세입 40,000+",
+        "중상주의 혹은 중앙집권제도 입법 완료"
+      ]
+    },
+    {
+      "id": "r148",
+      "name": "도로들의 나열",
+      "field": "technology",
+      "era": "중세",
+      "category": "경제",
+      "group": "technology-20",
+      "tier": 1,
+      "effects": [
+        "도로 건설"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r149",
+      "name": "정기적 시장 개최",
+      "field": "technology",
+      "era": "중세",
+      "category": "경제",
+      "group": "technology-20",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r148"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r150",
+      "name": "상업화폐 개발",
+      "field": "technology",
+      "era": "중세",
+      "category": "경제",
+      "group": "technology-20",
+      "tier": 3,
+      "effects": [
+        "세금 +1,000"
+      ],
+      "prerequisites": [
+        "r149",
+        "r153"
+      ],
+      "conditions": [
+        "금/은 생산량 1,000+",
+        "전체 세입 6,000+ 혹은 자체 세금 4,000+",
+        "귀족, 상인, 장인 영향력 합산 50+"
+      ]
+    },
+    {
+      "id": "r151",
+      "name": "은행적인 업무",
+      "field": "technology",
+      "era": "중세",
+      "category": "경제",
+      "group": "technology-20",
+      "tier": 4,
+      "effects": [
+        "세금 +5,000",
+        "중앙은행을 통한 대출 가능"
+      ],
+      "prerequisites": [
+        "r150"
+      ],
+      "conditions": [
+        "어떤 종류의 대학이든 존재",
+        "40,000금화 지불"
+      ]
+    },
+    {
+      "id": "r152",
+      "name": "외부무역 확대",
+      "field": "technology",
+      "era": "중세",
+      "category": "경제",
+      "group": "technology-20",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r153",
+      "name": "연안무역 개시",
+      "field": "technology",
+      "era": "중세",
+      "category": "경제",
+      "group": "technology-20",
+      "tier": 2,
+      "effects": [
+        "무역품 수익 +100"
+      ],
+      "prerequisites": [
+        "r152"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r154",
+      "name": "장거리 무역 네트워크",
+      "field": "technology",
+      "era": "중세",
+      "category": "경제",
+      "group": "technology-20",
+      "tier": 4,
+      "effects": [
+        "비밀"
+      ],
+      "prerequisites": [
+        "r150"
+      ],
+      "conditions": [
+        "전체 세입 10,000+ 혹은 자체 세금 6,000+",
+        "지중해 패권 10% 이상 보유"
+      ]
+    },
+    {
+      "id": "r155",
+      "name": "문헌 보존수단",
+      "field": "technology",
+      "era": "중세",
+      "category": "연구",
+      "group": "technology-21",
+      "tier": 1,
+      "effects": [
+        "종이 개발"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r156",
+      "name": "철학의 르네상스",
+      "field": "technology",
+      "era": "중세",
+      "category": "연구",
+      "group": "technology-21",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r155"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r157",
+      "name": "기초적인 대학",
+      "field": "technology",
+      "era": "중세",
+      "category": "연구",
+      "group": "technology-21",
+      "tier": 3,
+      "effects": [
+        "연구칸 +1"
+      ],
+      "prerequisites": [
+        "r156"
+      ],
+      "conditions": [
+        "연구 완료된 3티어 연구 수 3+",
+        "연구 완료된 연구 수 10+",
+        "10,000금화 지불"
+      ]
+    },
+    {
+      "id": "r158",
+      "name": "지식의 세속화",
+      "field": "technology",
+      "era": "중세",
+      "category": "연구",
+      "group": "technology-21",
+      "tier": 4,
+      "effects": [
+        "활자 인쇄술 개발"
+      ],
+      "prerequisites": [
+        "r157"
+      ],
+      "conditions": [
+        "어떤 종류의 대학이든 존재",
+        "국가위신 강대국 이상"
+      ]
+    },
+    {
+      "id": "r159",
+      "name": "철제 농기구 보급",
+      "field": "technology",
+      "era": "중세",
+      "category": "연구",
+      "group": "technology-21",
+      "tier": 1,
+      "effects": [
+        "곡식 생산 +1,000"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r160",
+      "name": "부족한 산출량",
+      "field": "technology",
+      "era": "중세",
+      "category": "연구",
+      "group": "technology-21",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r159"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r161",
+      "name": "콩심고 밀심고",
+      "field": "technology",
+      "era": "중세",
+      "category": "연구",
+      "group": "technology-21",
+      "tier": 3,
+      "effects": [
+        "곡식 생산 +1,000"
+      ],
+      "prerequisites": [
+        "r160"
+      ],
+      "conditions": [
+        "국내 곡식 생산량 3,000+",
+        "최대 병력 수 5,000+"
+      ]
+    },
+    {
+      "id": "r164",
+      "name": "관개수로 확장",
+      "field": "technology",
+      "era": "중세",
+      "category": "연구",
+      "group": "technology-21",
+      "tier": 3,
+      "effects": [
+        "곡식 생산 +1,000"
+      ],
+      "prerequisites": [
+        "r160"
+      ],
+      "conditions": [
+        "국내 곡식 생산량 2,000+",
+        "국내 철강 생산량 2,000+"
+      ]
+    },
+    {
+      "id": "r162",
+      "name": "아직도 부족한 산출량",
+      "field": "technology",
+      "era": "중세",
+      "category": "연구",
+      "group": "technology-21",
+      "tier": 4,
+      "effects": [
+        "곡식 생산 +2,000"
+      ],
+      "prerequisites": [
+        "r161",
+        "r164"
+      ],
+      "conditions": [
+        "국내 곡식 생산량 7,000+"
+      ]
+    },
+    {
+      "id": "r163",
+      "name": "계절에 따른 농사",
+      "field": "technology",
+      "era": "중세",
+      "category": "연구",
+      "group": "technology-21",
+      "tier": 5,
+      "effects": [
+        "곡식 생산 +5,000"
+      ],
+      "prerequisites": [
+        "r162"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r165",
+      "name": "모내기 도입",
+      "field": "technology",
+      "era": "중세",
+      "category": "연구",
+      "group": "technology-21",
+      "tier": 5,
+      "effects": [
+        "곡식 생산 +5,000"
+      ],
+      "prerequisites": [
+        "r162"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r166",
+      "name": "풍향을 바라보며",
+      "field": "technology",
+      "era": "중세",
+      "category": "선박",
+      "group": "technology-22",
+      "tier": 1,
+      "effects": [
+        "갤리선"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r167",
+      "name": "돛을 달아라",
+      "field": "technology",
+      "era": "중세",
+      "category": "선박",
+      "group": "technology-22",
+      "tier": 2,
+      "effects": [
+        "카락"
+      ],
+      "prerequisites": [
+        "r166"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r168",
+      "name": "중세해전 종결자",
+      "field": "technology",
+      "era": "중세",
+      "category": "선박",
+      "group": "technology-22",
+      "tier": 3,
+      "effects": [
+        "캐러밸"
+      ],
+      "prerequisites": [
+        "r167"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r169",
+      "name": "그리고 대양으로",
+      "field": "technology",
+      "era": "중세",
+      "category": "선박",
+      "group": "technology-22",
+      "tier": 4,
+      "effects": [
+        "미기재"
+      ],
+      "prerequisites": [
+        "r168"
+      ],
+      "conditions": [
+        "장거리 무역 네트워크 연구 완료",
+        "지중해 패권 10% 이상 보유",
+        "50,000금화 지불"
+      ]
+    },
+    {
+      "id": "r031",
+      "name": "심지에 불꽃을",
+      "field": "military",
+      "era": "근대",
+      "category": "보병",
+      "group": "military-5",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r032",
+      "name": "장전 효율성 증가",
+      "field": "military",
+      "era": "근대",
+      "category": "보병",
+      "group": "military-5",
+      "tier": 2,
+      "effects": [
+        "머스킷 해금"
+      ],
+      "prerequisites": [
+        "r031"
+      ],
+      "conditions": [
+        "기초적 공업기술 연구 완료",
+        "자본 축적 연구 완료",
+        "민간 기술자 지원 연구 완료",
+        "국내 철강 생산량 10,000+"
+      ]
+    },
+    {
+      "id": "r033",
+      "name": "더 뛰어난 화력",
+      "field": "military",
+      "era": "근대",
+      "category": "보병",
+      "group": "military-5",
+      "tier": 3,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r032"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r034",
+      "name": "일렬사격의 위엄",
+      "field": "military",
+      "era": "근대",
+      "category": "보병",
+      "group": "military-5",
+      "tier": 4,
+      "effects": [
+        "전열보병 해금"
+      ],
+      "prerequisites": [
+        "r033"
+      ],
+      "conditions": [
+        "기술개발 위탁 연구 완료",
+        "집단 노동 채택 연구 완료",
+        "국내 철강 생산량 40,000+"
+      ]
+    },
+    {
+      "id": "r035",
+      "name": "복잡해진 장전방식",
+      "field": "military",
+      "era": "근대",
+      "category": "보병",
+      "group": "military-5",
+      "tier": 5,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r034"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r036",
+      "name": "투자비용 확대",
+      "field": "military",
+      "era": "근대",
+      "category": "보병",
+      "group": "military-5",
+      "tier": 6,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r035"
+      ],
+      "conditions": [
+        "투자자본 확대 연구 완료",
+        "500,000£ 지불",
+        "철괴 300,000 소모"
+      ]
+    },
+    {
+      "id": "r037",
+      "name": "활강으로 부족한 사거리",
+      "field": "military",
+      "era": "근대",
+      "category": "보병",
+      "group": "military-5",
+      "tier": 7,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r036"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r038",
+      "name": "강선 도입",
+      "field": "military",
+      "era": "근대",
+      "category": "보병",
+      "group": "military-5",
+      "tier": 8,
+      "effects": [
+        "라이플 해금"
+      ],
+      "prerequisites": [
+        "r037"
+      ],
+      "conditions": [
+        "부품 규격화 연구 완료",
+        "예산 책정 연구 완료",
+        "군수산업 기반 확보 연구 완료",
+        "국내 철강 생산량 1,000,000+"
+      ]
+    },
+    {
+      "id": "r039",
+      "name": "장전방식 다변화",
+      "field": "military",
+      "era": "근대",
+      "category": "보병",
+      "group": "military-5",
+      "tier": 9,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r038"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r040",
+      "name": "베요넷 전투",
+      "field": "military",
+      "era": "근대",
+      "category": "보병",
+      "group": "military-5",
+      "tier": 10,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r039"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r041",
+      "name": "볼트액션",
+      "field": "military",
+      "era": "근대",
+      "category": "보병",
+      "group": "military-5",
+      "tier": 11,
+      "effects": [
+        "신식보병 해금"
+      ],
+      "prerequisites": [
+        "r040"
+      ],
+      "conditions": [
+        "산업혁명 연구 완료",
+        "시기 이른 전함 연구 완료",
+        "1,000,000£ 지불"
+      ]
+    },
+    {
+      "id": "r042",
+      "name": "중갑 무게 감안",
+      "field": "military",
+      "era": "근대",
+      "category": "기병",
+      "group": "military-6",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r043",
+      "name": "흉갑기병 양성",
+      "field": "military",
+      "era": "근대",
+      "category": "기병",
+      "group": "military-6",
+      "tier": 2,
+      "effects": [
+        "흉갑기병 해금"
+      ],
+      "prerequisites": [
+        "r042"
+      ],
+      "conditions": [
+        "장전 효율성 증가 연구 완료",
+        "150,000£ 지불"
+      ]
+    },
+    {
+      "id": "r044",
+      "name": "경기병 변화의 필요성",
+      "field": "military",
+      "era": "근대",
+      "category": "기병",
+      "group": "military-6",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r045",
+      "name": "척후방식 채택",
+      "field": "military",
+      "era": "근대",
+      "category": "기병",
+      "group": "military-6",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r044"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r046",
+      "name": "후사르 양성",
+      "field": "military",
+      "era": "근대",
+      "category": "기병",
+      "group": "military-6",
+      "tier": 3,
+      "effects": [
+        "후사르 해금"
+      ],
+      "prerequisites": [
+        "r045"
+      ],
+      "conditions": [
+        "100,000£ 지불",
+        "국내 군마 생산량 3,000+"
+      ]
+    },
+    {
+      "id": "r047",
+      "name": "다용도 기병 확대",
+      "field": "military",
+      "era": "근대",
+      "category": "기병",
+      "group": "military-6",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r048",
+      "name": "소형 총기 제작",
+      "field": "military",
+      "era": "근대",
+      "category": "기병",
+      "group": "military-6",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r047"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r049",
+      "name": "유격전의 대가",
+      "field": "military",
+      "era": "근대",
+      "category": "기병",
+      "group": "military-6",
+      "tier": 3,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r048"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r050",
+      "name": "드라군 채택",
+      "field": "military",
+      "era": "근대",
+      "category": "기병",
+      "group": "military-6",
+      "tier": 4,
+      "effects": [
+        "총기병 해금"
+      ],
+      "prerequisites": [
+        "r049"
+      ],
+      "conditions": [
+        "일렬사격의 위엄 연구 완료",
+        "150,000£ 지불",
+        "국내 철강 생산량 40,000+"
+      ]
+    },
+    {
+      "id": "r051",
+      "name": "흑색 재앙",
+      "field": "military",
+      "era": "근대",
+      "category": "연구",
+      "group": "military-7",
+      "tier": 1,
+      "effects": [
+        "화약 해금"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r052",
+      "name": "병기 제작의 효율성",
+      "field": "military",
+      "era": "근대",
+      "category": "연구",
+      "group": "military-7",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r053",
+      "name": "보급품 확보",
+      "field": "military",
+      "era": "근대",
+      "category": "연구",
+      "group": "military-7",
+      "tier": 2,
+      "effects": [
+        "화기병종의 화약 소모량 -50%"
+      ],
+      "prerequisites": [
+        "r052"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r054",
+      "name": "군사시설 확장",
+      "field": "military",
+      "era": "근대",
+      "category": "연구",
+      "group": "military-7",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r055",
+      "name": "국민의식 주도",
+      "field": "military",
+      "era": "근대",
+      "category": "연구",
+      "group": "military-7",
+      "tier": 2,
+      "effects": [
+        "개전 시 민병 징집"
+      ],
+      "prerequisites": [
+        "r054"
+      ],
+      "conditions": [
+        "계몽사상의 확장 연구 완료",
+        "호구조사 시행 연구 완료",
+        "100,000£ 지불"
+      ]
+    },
+    {
+      "id": "r056",
+      "name": "국민개병제",
+      "field": "military",
+      "era": "근대",
+      "category": "연구",
+      "group": "military-7",
+      "tier": 3,
+      "effects": [
+        "징병제 도입"
+      ],
+      "prerequisites": [
+        "r055"
+      ],
+      "conditions": [
+        "국가의 시민 연구 완료",
+        "일렬사격의 위엄 연구 완료"
+      ]
+    },
+    {
+      "id": "r057",
+      "name": "불을 토하는 괴수",
+      "field": "military",
+      "era": "근대",
+      "category": "공성",
+      "group": "military-8",
+      "tier": 1,
+      "effects": [
+        "화포 해금"
+      ],
+      "prerequisites": [],
+      "conditions": [
+        "50,000금화 지불",
+        "국내 철강 생산량 10,000+"
+      ]
+    },
+    {
+      "id": "r058",
+      "name": "수학적 계산 확대",
+      "field": "military",
+      "era": "근대",
+      "category": "공성",
+      "group": "military-8",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r057"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r059",
+      "name": "장거리 타격 강화",
+      "field": "military",
+      "era": "근대",
+      "category": "공성",
+      "group": "military-8",
+      "tier": 3,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r058"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r060",
+      "name": "근대적인 주포",
+      "field": "military",
+      "era": "근대",
+      "category": "공성",
+      "group": "military-8",
+      "tier": 4,
+      "effects": [
+        "야포 해금"
+      ],
+      "prerequisites": [
+        "r059"
+      ],
+      "conditions": [
+        "산업혁명 연구 완료",
+        "1,000,000£ 지불"
+      ]
+    },
+    {
+      "id": "r082",
+      "name": "인공적인 마석",
+      "field": "arcane",
+      "era": "근대",
+      "category": "성장 · 연구",
+      "group": "arcane-13",
+      "tier": 1,
+      "effects": [
+        "마력석 생산 시작"
+      ],
+      "prerequisites": [],
+      "conditions": [
+        "연구자 계열의 전설급 마법사 장교 보유 1+",
+        "100,000금화 지불"
+      ]
+    },
+    {
+      "id": "r083",
+      "name": "마석 가공의 효율성",
+      "field": "arcane",
+      "era": "근대",
+      "category": "성장 · 연구",
+      "group": "arcane-13",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r082"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r084",
+      "name": "실력 있는 세공사",
+      "field": "arcane",
+      "era": "근대",
+      "category": "성장 · 연구",
+      "group": "arcane-13",
+      "tier": 3,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r083"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r085",
+      "name": "마력 최대효율 확보",
+      "field": "arcane",
+      "era": "근대",
+      "category": "성장 · 연구",
+      "group": "arcane-13",
+      "tier": 4,
+      "effects": [
+        "마정석 생산 시작"
+      ],
+      "prerequisites": [
+        "r084"
+      ],
+      "conditions": [
+        "금을 만들고픈 마음 연구 완료",
+        "50,000£ 지불"
+      ]
+    },
+    {
+      "id": "r086",
+      "name": "자연적인 광산 확보",
+      "field": "arcane",
+      "era": "근대",
+      "category": "성장 · 연구",
+      "group": "arcane-13",
+      "tier": 1,
+      "effects": [
+        "마석 생산량 +10,000"
+      ],
+      "prerequisites": [],
+      "conditions": [
+        "국내 마석 통합 생산량 10,000+"
+      ]
+    },
+    {
+      "id": "r087",
+      "name": "채굴 과정 지원",
+      "field": "arcane",
+      "era": "근대",
+      "category": "성장 · 연구",
+      "group": "arcane-13",
+      "tier": 2,
+      "effects": [
+        "마석 생산량 +10,000"
+      ],
+      "prerequisites": [
+        "r086"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r088",
+      "name": "근원 탐구 심화",
+      "field": "arcane",
+      "era": "근대",
+      "category": "성장 · 연구",
+      "group": "arcane-13",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r089",
+      "name": "마탑의 발흥",
+      "field": "arcane",
+      "era": "근대",
+      "category": "성장 · 연구",
+      "group": "arcane-13",
+      "tier": 2,
+      "effects": [
+        "마탑 콘텐츠 해금"
+      ],
+      "prerequisites": [
+        "r088"
+      ],
+      "conditions": [
+        "연구자 계열 전설급 마법사 장교 보유 1+",
+        "주문술사 계열 전설급 마법사 장교 보유 1+",
+        "100,000£ 지불"
+      ]
+    },
+    {
+      "id": "r090",
+      "name": "태고시대의 단서",
+      "field": "arcane",
+      "era": "근대",
+      "category": "성장 · 연구",
+      "group": "arcane-13",
+      "tier": 3,
+      "effects": [
+        "국내 고대유적 등장"
+      ],
+      "prerequisites": [
+        "r089"
+      ],
+      "conditions": [
+        "마탑 보유 1+",
+        "국내 마석 생산량 20,000+"
+      ]
+    },
+    {
+      "id": "r091",
+      "name": "마법의 전성기",
+      "field": "arcane",
+      "era": "근대",
+      "category": "성장 · 연구",
+      "group": "arcane-13",
+      "tier": 4,
+      "effects": [
+        "미공개"
+      ],
+      "prerequisites": [
+        "r090"
+      ],
+      "conditions": [
+        "전설급 마법사 장교 보유 2+",
+        "고대종 및 고대마법 소유 3+",
+        "인공적인 마석 연구 완료",
+        "150,000£ 지불"
+      ]
+    },
+    {
+      "id": "r092",
+      "name": "대규모 마법 준비",
+      "field": "arcane",
+      "era": "근대",
+      "category": "성장 · 공성",
+      "group": "arcane-14",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r093",
+      "name": "마석 생산량 확보",
+      "field": "arcane",
+      "era": "근대",
+      "category": "성장 · 공성",
+      "group": "arcane-14",
+      "tier": 2,
+      "effects": [
+        "마석 생산량 +10,000"
+      ],
+      "prerequisites": [
+        "r092"
+      ],
+      "conditions": [
+        "자연적인 광산 확보 연구 완료",
+        "국내 마석 생산량 50,000+",
+        "마석 150,000 지불"
+      ]
+    },
+    {
+      "id": "r094",
+      "name": "대량지원대량화력",
+      "field": "arcane",
+      "era": "근대",
+      "category": "성장 · 공성",
+      "group": "arcane-14",
+      "tier": 3,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r093"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r095",
+      "name": "대규모 마법 시행",
+      "field": "arcane",
+      "era": "근대",
+      "category": "성장 · 공성",
+      "group": "arcane-14",
+      "tier": 4,
+      "effects": [
+        "광범위 살상마법 개발"
+      ],
+      "prerequisites": [
+        "r094"
+      ],
+      "conditions": [
+        "마탑의 발흥 연구 완료",
+        "마석 100,000 지불",
+        "200,000£ 지불"
+      ]
+    },
+    {
+      "id": "r122",
+      "name": "호구조사 시행",
+      "field": "economy",
+      "era": "근대",
+      "category": "국가",
+      "group": "economy-17",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r123",
+      "name": "간접세 활성화",
+      "field": "economy",
+      "era": "근대",
+      "category": "국가",
+      "group": "economy-17",
+      "tier": 2,
+      "effects": [
+        "본토 세입 비례 세금 증가"
+      ],
+      "prerequisites": [
+        "r122"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r124",
+      "name": "조세제도 재정비",
+      "field": "economy",
+      "era": "근대",
+      "category": "국가",
+      "group": "economy-17",
+      "tier": 3,
+      "effects": [
+        "본토 세입 비례 세금 증가"
+      ],
+      "prerequisites": [
+        "r123"
+      ],
+      "conditions": [
+        "중세 기술학의 조세제도 정비 연구 완료",
+        "국가 총 세입 70,000+"
+      ]
+    },
+    {
+      "id": "r125",
+      "name": "국가금융 정상화",
+      "field": "economy",
+      "era": "근대",
+      "category": "국가",
+      "group": "economy-17",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r126",
+      "name": "중앙은행 신설",
+      "field": "economy",
+      "era": "근대",
+      "category": "국가",
+      "group": "economy-17",
+      "tier": 2,
+      "effects": [
+        "중앙은행 설치",
+        "화폐를 금화에서 £로 변경"
+      ],
+      "prerequisites": [
+        "r125"
+      ],
+      "conditions": [
+        "은행적인 업무 연구 완료",
+        "300,000금화 지불"
+      ]
+    },
+    {
+      "id": "r127",
+      "name": "국채 발행",
+      "field": "economy",
+      "era": "근대",
+      "category": "국가",
+      "group": "economy-17",
+      "tier": 3,
+      "effects": [
+        "중앙은행에서 채무 발행 가능"
+      ],
+      "prerequisites": [
+        "r126"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r128",
+      "name": "무역상의 이익",
+      "field": "economy",
+      "era": "근대",
+      "category": "국가",
+      "group": "economy-17",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r129",
+      "name": "관세제도 채택",
+      "field": "economy",
+      "era": "근대",
+      "category": "국가",
+      "group": "economy-17",
+      "tier": 2,
+      "effects": [
+        "본토 외 세입 비례 세금 증가"
+      ],
+      "prerequisites": [
+        "r128"
+      ],
+      "conditions": [
+        "해상 지배권 20%+",
+        "총 세입 50,000+ 혹은 자체 세금 30,000+"
+      ]
+    },
+    {
+      "id": "r130",
+      "name": "민간기업 투자",
+      "field": "economy",
+      "era": "근대",
+      "category": "시민",
+      "group": "economy-18",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r131",
+      "name": "투자자 증대",
+      "field": "economy",
+      "era": "근대",
+      "category": "시민",
+      "group": "economy-18",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r130"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r132",
+      "name": "국가산업의 밑바탕",
+      "field": "economy",
+      "era": "근대",
+      "category": "시민",
+      "group": "economy-18",
+      "tier": 3,
+      "effects": [
+        "철강 생산량 +10,000"
+      ],
+      "prerequisites": [
+        "r131"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r133",
+      "name": "민간 기술자 지원",
+      "field": "economy",
+      "era": "근대",
+      "category": "시민",
+      "group": "economy-18",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r134",
+      "name": "기술개발 위탁",
+      "field": "economy",
+      "era": "근대",
+      "category": "시민",
+      "group": "economy-18",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r133"
+      ],
+      "conditions": [
+        "투자자 증대 연구 완료",
+        "자본 축적 연구 완료",
+        "30,000£ 지불"
+      ]
+    },
+    {
+      "id": "r135",
+      "name": "군수산업 기반 확보",
+      "field": "economy",
+      "era": "근대",
+      "category": "시민",
+      "group": "economy-18",
+      "tier": 3,
+      "effects": [
+        "철강 생산량 +30,000"
+      ],
+      "prerequisites": [
+        "r134"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r170",
+      "name": "계몽사상의 확장",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 1,
+      "effects": [
+        "사상가 출현"
+      ],
+      "prerequisites": [],
+      "conditions": [
+        "관료제도 정착 연구 완료",
+        "제도상의 문제점 연구 완료"
+      ]
+    },
+    {
+      "id": "r171",
+      "name": "개인과 집단",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r170"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r172",
+      "name": "국가의 시민",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 3,
+      "effects": [
+        "국내 민주주의 열망 증가"
+      ],
+      "prerequisites": [
+        "r171"
+      ],
+      "conditions": [
+        "자체 세금 40,000+"
+      ]
+    },
+    {
+      "id": "r173",
+      "name": "관료제도 정착",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r174",
+      "name": "능력주의 선발",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r173"
+      ],
+      "conditions": [
+        "교육제도 확립 연구 완료",
+        "제도상의 문제점 연구 완료"
+      ]
+    },
+    {
+      "id": "r175",
+      "name": "행정 절차 표준화",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 3,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r174"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r176",
+      "name": "혁신관료제 채택",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 4,
+      "effects": [
+        "본토 세입 비례 세금 증가"
+      ],
+      "prerequisites": [
+        "r175"
+      ],
+      "conditions": [
+        "공교육 설치 연구 완료",
+        "투자자본 확대 연구 완료",
+        "100,000£ 지불"
+      ]
+    },
+    {
+      "id": "r177",
+      "name": "제도상의 문제점",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r178",
+      "name": "관료 선발 확대",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r177"
+      ],
+      "conditions": [
+        "공교육 설치 연구 완료",
+        "투자자본 확대 연구 완료",
+        "아무 종류의 대학 설치"
+      ]
+    },
+    {
+      "id": "r179",
+      "name": "의회정치 확립",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 3,
+      "effects": [
+        "국가의 시민 해금 시 민주주의 열망을 입헌군주제 혹은 군주과두정으로 전환 가능"
+      ],
+      "prerequisites": [
+        "r178"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r180",
+      "name": "상설 외교",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 1,
+      "effects": [
+        "국가 간 공사관 설치 가능"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r181",
+      "name": "국가 주권의 인정",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r180"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r182",
+      "name": "만국공법 발흥",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 3,
+      "effects": [
+        "강제성 있는 조약 체결 또는 강요 가능"
+      ],
+      "prerequisites": [
+        "r181"
+      ],
+      "conditions": [
+        "계몽사상의 확장 연구 완료",
+        "언론 집필 연구 완료"
+      ]
+    },
+    {
+      "id": "r183",
+      "name": "다자외교와 국제연합",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 4,
+      "effects": [
+        "4개국 이상의 세력 형성 가능"
+      ],
+      "prerequisites": [
+        "r182"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r184",
+      "name": "교육제도 확립",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r185",
+      "name": "언론 집필",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 2,
+      "effects": [
+        "언론 등장"
+      ],
+      "prerequisites": [
+        "r184"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r186",
+      "name": "공교육 설치",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 3,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r185"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r187",
+      "name": "기초적인 사회복지",
+      "field": "technology",
+      "era": "근대",
+      "category": "행정",
+      "group": "technology-23",
+      "tier": 4,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r186"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r188",
+      "name": "기초적 공업기술",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이전 · 공업",
+      "group": "technology-24",
+      "tier": 1,
+      "effects": [
+        "철강 생산량 +10,000"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r189",
+      "name": "집단 노동 채택",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이전 · 공업",
+      "group": "technology-24",
+      "tier": 2,
+      "effects": [
+        "철강 생산량 +20,000"
+      ],
+      "prerequisites": [
+        "r188"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r190",
+      "name": "부품 규격화",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이전 · 공업",
+      "group": "technology-24",
+      "tier": 3,
+      "effects": [
+        "철강 생산량 +30,000"
+      ],
+      "prerequisites": [
+        "r189"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r192",
+      "name": "석탄 채굴 확장",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이전 · 석탄",
+      "group": "technology-24",
+      "tier": 1,
+      "effects": [
+        "연료 생산량 +1,000"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r193",
+      "name": "펌프 기술 채택",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이전 · 석탄",
+      "group": "technology-24",
+      "tier": 2,
+      "effects": [
+        "연료 생산량 +1,000"
+      ],
+      "prerequisites": [
+        "r192"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r194",
+      "name": "코크스 공법",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이전 · 석탄",
+      "group": "technology-24",
+      "tier": 3,
+      "effects": [
+        "연료 생산량 +1,000"
+      ],
+      "prerequisites": [
+        "r193"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r195",
+      "name": "자본 축적",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이전 · 자본",
+      "group": "technology-24",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": [
+        "500,000£ 지불"
+      ]
+    },
+    {
+      "id": "r196",
+      "name": "투자자본 확대",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이전 · 자본",
+      "group": "technology-24",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r195"
+      ],
+      "conditions": [
+        "1,000,000£ 지불"
+      ]
+    },
+    {
+      "id": "r197",
+      "name": "예산 책정",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이전 · 자본",
+      "group": "technology-24",
+      "tier": 3,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r196"
+      ],
+      "conditions": [
+        "2,000,000£ 지불"
+      ]
+    },
+    {
+      "id": "r191",
+      "name": "산업혁명",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명",
+      "group": "technology-24",
+      "tier": 4,
+      "effects": [
+        "본토 세입 비례 세금 대폭 증가",
+        "철강 생산량 대폭 증가",
+        "연료 생산량 대폭 증가"
+      ],
+      "prerequisites": [
+        "r190",
+        "r194",
+        "r197"
+      ],
+      "conditions": [
+        "국가산업의 밑바탕 연구 완료",
+        "군수산업 기반 확보 연구 완료",
+        "국가의 시민 연구 완료",
+        "혁신관료제 채택 연구 완료",
+        "기초적인 사회복지 연구 완료",
+        "부품 규격화 연구 완료",
+        "코크스 공법 연구 완료",
+        "예산 책정 연구 완료"
+      ]
+    },
+    {
+      "id": "r198",
+      "name": "증기기관 유용성 증대",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 기관 및 차량",
+      "group": "technology-24",
+      "tier": 5,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r191"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r199",
+      "name": "석탄 소비 본격화",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 기관 및 차량",
+      "group": "technology-24",
+      "tier": 6,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r198"
+      ],
+      "conditions": [
+        "국내 연료 생산량 10,000+"
+      ]
+    },
+    {
+      "id": "r200",
+      "name": "디젤 엔진 제작",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 기관 및 차량",
+      "group": "technology-24",
+      "tier": 7,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r199",
+        "r204"
+      ],
+      "conditions": [
+        "석유 정제기술 개발 연구 완료",
+        "연료 50,000 지불"
+      ]
+    },
+    {
+      "id": "r201",
+      "name": "자동차 기술",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 기관 및 차량",
+      "group": "technology-24",
+      "tier": 8,
+      "effects": [
+        "초기형 장갑차 해금"
+      ],
+      "prerequisites": [
+        "r200"
+      ],
+      "conditions": [
+        "연료 50,000 지불",
+        "400,000£ 지불"
+      ]
+    },
+    {
+      "id": "r202",
+      "name": "무한궤도",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 기관 및 차량",
+      "group": "technology-24",
+      "tier": 9,
+      "effects": [
+        "초기형 탱크 해금"
+      ],
+      "prerequisites": [
+        "r201"
+      ],
+      "conditions": [
+        "철괴 5,000,000 지불",
+        "연료 100,000 지불",
+        "1,000,000£ 지불"
+      ]
+    },
+    {
+      "id": "r203",
+      "name": "검은 황금 채굴",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 석유",
+      "group": "technology-24",
+      "tier": 5,
+      "effects": [
+        "연료 생산량 +5,000"
+      ],
+      "prerequisites": [
+        "r191"
+      ],
+      "conditions": [
+        "국내 연료 생산량 10,000+",
+        "300,000£ 지불"
+      ]
+    },
+    {
+      "id": "r204",
+      "name": "석유 정제기술 개발",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 석유",
+      "group": "technology-24",
+      "tier": 6,
+      "effects": [
+        "연료 생산량 +5,000"
+      ],
+      "prerequisites": [
+        "r203"
+      ],
+      "conditions": [
+        "500,000£ 지불"
+      ]
+    },
+    {
+      "id": "r205",
+      "name": "장거리 이동 확대",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 철도",
+      "group": "technology-24",
+      "tier": 5,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r191"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r206",
+      "name": "대륙간 이음새",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 철도",
+      "group": "technology-24",
+      "tier": 6,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r205"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r207",
+      "name": "철로 건설",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 철도",
+      "group": "technology-24",
+      "tier": 7,
+      "effects": [
+        "본토 세입 비례 세금 증가"
+      ],
+      "prerequisites": [
+        "r206"
+      ],
+      "conditions": [
+        "석탄 소비 본격화 연구 완료",
+        "철괴 500,000 지불",
+        "연료 50,000 지불"
+      ]
+    },
+    {
+      "id": "r209",
+      "name": "운송량 확대",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 해운",
+      "group": "technology-24",
+      "tier": 5,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r191"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r210",
+      "name": "해운사업 투자 증대",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 해운",
+      "group": "technology-24",
+      "tier": 6,
+      "effects": [
+        "무역품 수입 증가"
+      ],
+      "prerequisites": [
+        "r209"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r211",
+      "name": "운하 건설",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 해운",
+      "group": "technology-24",
+      "tier": 7,
+      "effects": [
+        "본토 외 세입 비례 세금 증가"
+      ],
+      "prerequisites": [
+        "r210"
+      ],
+      "conditions": [
+        "석유 정제기술 개발 연구 완료",
+        "철괴 500,000 지불",
+        "400,000£ 지불"
+      ]
+    },
+    {
+      "id": "r208",
+      "name": "물류 혁신",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후",
+      "group": "technology-24",
+      "tier": 8,
+      "effects": [
+        "국토 크기 비례 세금 증가"
+      ],
+      "prerequisites": [
+        "r207",
+        "r211"
+      ],
+      "conditions": [
+        "철로 건설 연구 완료",
+        "운하 건설 연구 완료",
+        "600,000£ 지불"
+      ]
+    },
+    {
+      "id": "r212",
+      "name": "강철로 된 이카루스",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 항공",
+      "group": "technology-24",
+      "tier": 5,
+      "effects": [
+        "복엽기 해금"
+      ],
+      "prerequisites": [
+        "r191"
+      ],
+      "conditions": [
+        "철괴 1,000,000 지불",
+        "1,000,000£ 지불"
+      ]
+    },
+    {
+      "id": "r213",
+      "name": "선회기술 강화",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 항공",
+      "group": "technology-24",
+      "tier": 6,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r212"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r214",
+      "name": "전투용 복엽기",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 항공",
+      "group": "technology-24",
+      "tier": 7,
+      "effects": [
+        "전투기 해금"
+      ],
+      "prerequisites": [
+        "r213"
+      ],
+      "conditions": [
+        "디젤 엔진 제작 연구 완료",
+        "2,000,000£ 지불"
+      ]
+    },
+    {
+      "id": "r215",
+      "name": "중량 강화",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 항공",
+      "group": "technology-24",
+      "tier": 8,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r214"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r216",
+      "name": "폭격기 개발",
+      "field": "technology",
+      "era": "근대",
+      "category": "연구 · 산업혁명 이후 · 항공",
+      "group": "technology-24",
+      "tier": 9,
+      "effects": [
+        "폭격기 해금"
+      ],
+      "prerequisites": [
+        "r215"
+      ],
+      "conditions": [
+        "2,000,000£ 지불"
+      ]
+    },
+    {
+      "id": "r217",
+      "name": "선체 거대화",
+      "field": "technology",
+      "era": "근대",
+      "category": "선박",
+      "group": "technology-25",
+      "tier": 1,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [],
+      "conditions": []
+    },
+    {
+      "id": "r218",
+      "name": "함포 경량화",
+      "field": "technology",
+      "era": "근대",
+      "category": "선박",
+      "group": "technology-25",
+      "tier": 2,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r217"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r219",
+      "name": "전열사격 군함",
+      "field": "technology",
+      "era": "근대",
+      "category": "선박",
+      "group": "technology-25",
+      "tier": 3,
+      "effects": [
+        "전열함 해금"
+      ],
+      "prerequisites": [
+        "r218"
+      ],
+      "conditions": [
+        "일렬사격의 위엄 연구 완료",
+        "300,000£ 지불"
+      ]
+    },
+    {
+      "id": "r220",
+      "name": "철판 덧대기",
+      "field": "technology",
+      "era": "근대",
+      "category": "선박",
+      "group": "technology-25",
+      "tier": 4,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r219"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r221",
+      "name": "부유하는 포대",
+      "field": "technology",
+      "era": "근대",
+      "category": "선박",
+      "group": "technology-25",
+      "tier": 5,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r220"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r222",
+      "name": "철갑선 채택",
+      "field": "technology",
+      "era": "근대",
+      "category": "선박",
+      "group": "technology-25",
+      "tier": 6,
+      "effects": [
+        "철갑선 해금"
+      ],
+      "prerequisites": [
+        "r221"
+      ],
+      "conditions": [
+        "산업혁명 연구 완료",
+        "철괴 1,000,000 지불"
+      ]
+    },
+    {
+      "id": "r223",
+      "name": "구축함 분류",
+      "field": "technology",
+      "era": "근대",
+      "category": "선박",
+      "group": "technology-25",
+      "tier": 7,
+      "effects": [
+        "구축함 해금"
+      ],
+      "prerequisites": [
+        "r222"
+      ],
+      "conditions": [
+        "철괴 500,000 지불",
+        "300,000£ 지불"
+      ]
+    },
+    {
+      "id": "r224",
+      "name": "순양함 구분",
+      "field": "technology",
+      "era": "근대",
+      "category": "선박",
+      "group": "technology-25",
+      "tier": 8,
+      "effects": [
+        "순양함 해금"
+      ],
+      "prerequisites": [
+        "r223"
+      ],
+      "conditions": [
+        "철괴 500,000 지불",
+        "300,000£ 지불"
+      ]
+    },
+    {
+      "id": "r225",
+      "name": "시기 이른 전함",
+      "field": "technology",
+      "era": "근대",
+      "category": "선박",
+      "group": "technology-25",
+      "tier": 9,
+      "effects": [
+        "전드레드노트급 전함 해금"
+      ],
+      "prerequisites": [
+        "r224"
+      ],
+      "conditions": [
+        "석탄 소비 본격화 연구 완료",
+        "철괴 1,000,000 지불",
+        "500,000£ 지불"
+      ]
+    },
+    {
+      "id": "r226",
+      "name": "거함거포주의",
+      "field": "technology",
+      "era": "근대",
+      "category": "선박",
+      "group": "technology-25",
+      "tier": 10,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r225"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "r227",
+      "name": "모든 전함의 원류",
+      "field": "technology",
+      "era": "근대",
+      "category": "선박",
+      "group": "technology-25",
+      "tier": 11,
+      "effects": [
+        "드레드노트급 전함 해금"
+      ],
+      "prerequisites": [
+        "r226"
+      ],
+      "conditions": [
+        "석유 정제기술 개발 연구 완료",
+        "1,000,000£ 지불"
+      ]
+    },
+    {
+      "id": "r228",
+      "name": "최종진화체",
+      "field": "technology",
+      "era": "근대",
+      "category": "선박",
+      "group": "technology-25",
+      "tier": 12,
+      "effects": [
+        "초드레드노트급 전함 해금"
+      ],
+      "prerequisites": [
+        "r227"
+      ],
+      "conditions": [
+        "디젤 엔진 제작 연구 완료",
+        "2,000,000£ 지불"
+      ]
+    },
+    {
+      "id": "r229",
+      "name": "함재기 채택",
+      "field": "technology",
+      "era": "근대",
+      "category": "선박",
+      "group": "technology-25",
+      "tier": 12,
+      "effects": [
+        "효과 없음"
+      ],
+      "prerequisites": [
+        "r227"
+      ],
+      "conditions": [
+        "전투용 복엽기 연구 완료",
+        "철괴 5,000,000 지불"
+      ]
+    },
+    {
+      "id": "r230",
+      "name": "해상의 비행장",
+      "field": "technology",
+      "era": "근대",
+      "category": "선박",
+      "group": "technology-25",
+      "tier": 13,
+      "effects": [
+        "항공모함 해금"
+      ],
+      "prerequisites": [
+        "r229"
+      ],
+      "conditions": [
+        "연료 200,000 지불",
+        "2,000,000£ 지불"
+      ]
+    }
+  ],
+  "conditionLinks": [
+    {
+      "source": "r021",
+      "target": "r005",
+      "type": "condition"
+    },
+    {
+      "source": "r021",
+      "target": "r010",
+      "type": "condition"
+    },
+    {
+      "source": "r008",
+      "target": "r014",
+      "type": "condition"
+    },
+    {
+      "source": "r003",
+      "target": "r017",
+      "type": "condition"
+    },
+    {
+      "source": "r159",
+      "target": "r023",
+      "type": "condition"
+    },
+    {
+      "source": "r103",
+      "target": "r026",
+      "type": "condition"
+    },
+    {
+      "source": "r101",
+      "target": "r030",
+      "type": "condition"
+    },
+    {
+      "source": "r020",
+      "target": "r232",
+      "type": "condition"
+    },
+    {
+      "source": "r143",
+      "target": "r139",
+      "type": "or"
+    },
+    {
+      "source": "r146",
+      "target": "r139",
+      "type": "or"
+    },
+    {
+      "source": "r138",
+      "target": "r146",
+      "type": "condition"
+    },
+    {
+      "source": "r154",
+      "target": "r169",
+      "type": "condition"
+    },
+    {
+      "source": "r188",
+      "target": "r032",
+      "type": "condition"
+    },
+    {
+      "source": "r195",
+      "target": "r032",
+      "type": "condition"
+    },
+    {
+      "source": "r133",
+      "target": "r032",
+      "type": "condition"
+    },
+    {
+      "source": "r134",
+      "target": "r034",
+      "type": "condition"
+    },
+    {
+      "source": "r189",
+      "target": "r034",
+      "type": "condition"
+    },
+    {
+      "source": "r196",
+      "target": "r036",
+      "type": "condition"
+    },
+    {
+      "source": "r190",
+      "target": "r038",
+      "type": "condition"
+    },
+    {
+      "source": "r197",
+      "target": "r038",
+      "type": "condition"
+    },
+    {
+      "source": "r135",
+      "target": "r038",
+      "type": "condition"
+    },
+    {
+      "source": "r191",
+      "target": "r041",
+      "type": "condition"
+    },
+    {
+      "source": "r225",
+      "target": "r041",
+      "type": "condition"
+    },
+    {
+      "source": "r032",
+      "target": "r043",
+      "type": "condition"
+    },
+    {
+      "source": "r034",
+      "target": "r050",
+      "type": "condition"
+    },
+    {
+      "source": "r170",
+      "target": "r055",
+      "type": "condition"
+    },
+    {
+      "source": "r122",
+      "target": "r055",
+      "type": "condition"
+    },
+    {
+      "source": "r172",
+      "target": "r056",
+      "type": "condition"
+    },
+    {
+      "source": "r034",
+      "target": "r056",
+      "type": "condition"
+    },
+    {
+      "source": "r191",
+      "target": "r060",
+      "type": "condition"
+    },
+    {
+      "source": "r073",
+      "target": "r085",
+      "type": "condition"
+    },
+    {
+      "source": "r082",
+      "target": "r091",
+      "type": "condition"
+    },
+    {
+      "source": "r086",
+      "target": "r093",
+      "type": "condition"
+    },
+    {
+      "source": "r089",
+      "target": "r095",
+      "type": "condition"
+    },
+    {
+      "source": "r140",
+      "target": "r124",
+      "type": "condition"
+    },
+    {
+      "source": "r151",
+      "target": "r126",
+      "type": "condition"
+    },
+    {
+      "source": "r131",
+      "target": "r134",
+      "type": "condition"
+    },
+    {
+      "source": "r195",
+      "target": "r134",
+      "type": "condition"
+    },
+    {
+      "source": "r173",
+      "target": "r170",
+      "type": "condition"
+    },
+    {
+      "source": "r177",
+      "target": "r170",
+      "type": "condition"
+    },
+    {
+      "source": "r184",
+      "target": "r174",
+      "type": "condition"
+    },
+    {
+      "source": "r177",
+      "target": "r174",
+      "type": "condition"
+    },
+    {
+      "source": "r186",
+      "target": "r176",
+      "type": "condition"
+    },
+    {
+      "source": "r196",
+      "target": "r176",
+      "type": "condition"
+    },
+    {
+      "source": "r186",
+      "target": "r178",
+      "type": "condition"
+    },
+    {
+      "source": "r196",
+      "target": "r178",
+      "type": "condition"
+    },
+    {
+      "source": "r170",
+      "target": "r182",
+      "type": "condition"
+    },
+    {
+      "source": "r185",
+      "target": "r182",
+      "type": "condition"
+    },
+    {
+      "source": "r132",
+      "target": "r191",
+      "type": "condition"
+    },
+    {
+      "source": "r135",
+      "target": "r191",
+      "type": "condition"
+    },
+    {
+      "source": "r172",
+      "target": "r191",
+      "type": "condition"
+    },
+    {
+      "source": "r176",
+      "target": "r191",
+      "type": "condition"
+    },
+    {
+      "source": "r187",
+      "target": "r191",
+      "type": "condition"
+    },
+    {
+      "source": "r190",
+      "target": "r191",
+      "type": "condition"
+    },
+    {
+      "source": "r194",
+      "target": "r191",
+      "type": "condition"
+    },
+    {
+      "source": "r197",
+      "target": "r191",
+      "type": "condition"
+    },
+    {
+      "source": "r204",
+      "target": "r200",
+      "type": "condition"
+    },
+    {
+      "source": "r199",
+      "target": "r207",
+      "type": "condition"
+    },
+    {
+      "source": "r204",
+      "target": "r211",
+      "type": "condition"
+    },
+    {
+      "source": "r207",
+      "target": "r208",
+      "type": "condition"
+    },
+    {
+      "source": "r211",
+      "target": "r208",
+      "type": "condition"
+    },
+    {
+      "source": "r200",
+      "target": "r214",
+      "type": "condition"
+    },
+    {
+      "source": "r034",
+      "target": "r219",
+      "type": "condition"
+    },
+    {
+      "source": "r191",
+      "target": "r222",
+      "type": "condition"
+    },
+    {
+      "source": "r199",
+      "target": "r225",
+      "type": "condition"
+    },
+    {
+      "source": "r204",
+      "target": "r227",
+      "type": "condition"
+    },
+    {
+      "source": "r200",
+      "target": "r228",
+      "type": "condition"
+    },
+    {
+      "source": "r214",
+      "target": "r229",
+      "type": "condition"
+    }
+  ]
+}
